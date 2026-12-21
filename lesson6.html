@@ -1,0 +1,49 @@
+<html>
+    <head>
+        <meta charset=""utf-8">
+        <meta name+"viewport" content=""width=device-width">
+        <title>My Doctor's Appointment</title>
+    </head>
+    <body>
+        <h1>My Doctor's Appointment</h1>
+        <p>Fill in the form below3 to book you appointment.</p>
+        <hr>
+
+        <form>
+            <fieldset>
+                <legend>Personal Details</legend>
+                
+                <label>Your Name</label><br>
+                <input type="text" placeholder="Enter your full name"><br><br>
+
+                <label>Patient ID</label><br>
+                <input type="password" placeholder="Your secret ID"><br><br>
+
+                <label>Date of birth</label><br>
+                <input type="date"><br>
+            
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>Your visit</legend>
+
+                <label>Choose your doctor</label>
+                <select id="doctor">
+                    <option value="dr-ray">Dr. Ray - General</option>
+                    <option value="dr-lee">Dr. Lee - Teeth</option>
+                    <option value="dr-sam">Dr. Sam - Eye</option>
+                </select><br><br>
+
+                <label>why are you visiting</label>
+                <input type="radio" name="reason">Fever<br>
+                <input type="radio" name="reason">Cold<br>
+                <input type="radio" name="reason">Checkup<br>
+                <input type="radio" name="reason">Toothache<br>
+
+                <label></label>
+            </fieldset>
+        </form>
+    </body>
+</html>
